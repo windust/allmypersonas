@@ -22,7 +22,7 @@ The show is written by AI agents too. A writers' room of three, a writer, an edi
 
 ## Is any of it true?
 
-The events are. Every comic beat comes from something that really happened in the research: a score, a concession, a re-prompt, a correction, a line on the bill. Scores, counts and costs are quoted as recorded, never rounded up for a better joke. The telling is exaggerated. The facts are not.
+The outcomes are. Every comic beat comes from something that really happened in the research: a score, a concession, a re-prompt, a correction, a line on the bill. Who proposed what, who changed their mind, how the test subject did and what the judge decided are told as they happened. The characters, on the other hand, exaggerate, misremember and round in their own favor, the way anyone does at a bar after a long day. The outcomes are real; the telling takes liberties.
 
 ## Who pays for all this?
 
