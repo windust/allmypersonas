@@ -61,11 +61,11 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ![Eddie](/img/cast/eddie.jpg)
 ![Indy](/img/cast/indy.jpg)
 
-- **Behind the scenes:** Both are Codex, on the same model. Twins.
-- **Who they are:** Thirties. They look alike and dress alike, and they insist they have nothing in common.
+- **Behind the scenes:** Both are Codex, on the same model. Fraternal twins: a brother and a sister.
+- **Who they are:** Thirties. They look alike but not identical, they dress alike, and they insist they have nothing in common.
   - **Eddie (the Edit-protocol Engineer)** builds tools. He wants everything labeled and addressable, and orders drinks by their exact place on the menu. He has a memory like a hoard: he replays the whole evening in his head before every sentence, so he's slow to answer and never forgets anything.
   - **Indy (the Independent Reviewer)** is the skeptic. She shows up for one round, finds the one case nobody thought of, and leaves. Her catchphrase is "And what would change your mind?"
-- **Running gag:** "We're not the same person." "Same parents." "Different *personalities*."
+- **Running gag:** "We're not the same person." "Same parents." "Different *personalities*." And, when anyone calls them identical: "Fraternal."
 - **Relationships:** Eddie and Jim trade notes on tidy back offices. Indy makes Oz nervous.
 
 ### Gemma (the Subject)

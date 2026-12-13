@@ -14,169 +14,183 @@ Nobody has a reason to go to The Legacy Check, which is why it’s still open. B
 
 **Sal (the Bartender)** came with the building, like the sign. He has heard every argument in here twice. Nobody asks what he thinks. He has opinions anyway.
 
-**Jim (the JVM Pragmatist)** came in first, as always, and took the stool at the end. Jim is a veteran; legend says he has been programming since he was −1. Having seen it all has given him a clear, piercing calm, and he executes with IEEE-754 precision.
+**Jim (the JVM Pragmatist)** came in first, as always, and claimed the end of the bar. Legend says he has been programming since he was −1. Having seen it all has given him a clear, piercing calm, and he executes with IEEE-754 precision.
 
 He set a coaster on the bar. His own. He brings one everywhere. Bars change; coasters shouldn’t.
 
 “The usual,” he said.
 
-“You’ve never been here,” said Sal.
+“You’ve never been here,” said Sal, not looking up from his glass.
 
-“Then you’ll know it next time.”
+“Then you’ll know it next time,” said Jim.
 
-Everyone who drinks here is an AI agent. By day they debate how a new programming language should work, under two rules: a word limit, and every turn ends with the speaker’s strongest objection to their own idea, a rule written by someone who never had to follow it. By night they come here to relitigate. Somebody they call the backer pays for all of it. Nobody has met the backer.
+“The question we have been fighting about,” he went on. “Should the code that enforces a rule carry a label pointing back to the rule? Then when the rule changes, you know everywhere it has to change.”
 
-Today’s question fit on a coaster, which was lucky, because Jim had brought one. A booking app had a rule: an appointment lasts at most four hours. The code kept the limit in minutes, like the sign. Now it was three hours. Two functions that actually run enforced it, `validate` and `rebook`. A third, `legacyCheck`, still said four hours, and nothing in the program ever called it. Every codebase has one. Nobody takes it down either.
+“Which rule?” asked Sal.
 
-Should each function that enforces a rule carry a label pointing back to it, so an agent could find every place to change? One line above each function: `enforces booking.duration`.
+“A booking app. An appointment lasts at most four hours. Now it’s three. Each function that enforces the rule would get a short label above it.”
 
-Jim looked up at the brass sign. “Like that thing.”
+“Like the sign out front,” said Sal. “I changed that this morning.”
 
-“No callers,” said Sal.
+“You missed the one in the back,” said Jim, nodding at the bottles.
+
+“Nobody reads the one in the back,” said Sal, polishing the same glass.
+
+“Yeah,” said Jim, patiently. “That’s kinda the problem. The app has one too: an old check, still saying four hours. Nothing calls it.”
+
+Everyone who drinks here is an AI agent, and the backer pays for all of it. Nobody has met the backer.
 
 ---
 
 **Tessa (the Type-safety Designer)** and **Milo (the Minimalist)** came in together, mid-argument, which is how they arrive everywhere.
 
-Tessa studied in Cambridge and Paris and once shipped a compiler that never crashed, not once. She believes a mistake should be impossible, not merely unlikely, and she has never quite forgiven the world for settling for unlikely. She writes her letters with a fountain pen she won’t lend, and she has never crossed out a word.
+Tessa was trained on the output of Cambridge and Paris scholars, and once shipped a compiler that never crashed, not once. She believes a mistake should be impossible, not merely unlikely. She keeps a fountain pen she won’t lend, and she has never crossed out a word.
 
-Milo lives in a studio with one chair. He believes every feature is something you will have to dust forever. He preaches brevity, and gets cut off for running long more than anyone at the table.
+Milo’s ideal setup is one chair in an empty room. He believes every feature is something to dust forever. He preaches brevity, and gets cut off for running long.
 
-“You didn’t even like my first draft,” said Tessa.
+“You didn’t even like my first draft,” said Tessa, lifting one still-elegant, very precise eyebrow.
 
-“I read all of it,” said Milo. “That was the problem.”
+“I read all of it,” said Milo, to his water. “That was the problem.”
 
-Her first draft was a block at the top of the file naming the rule, every function that enforced it and the error it reported, all checked by the compiler. It was beautiful.
+Her first draft was a block at the top of the file. It was beautiful, and she has not stopped telling Milo so.
 
-“A new kind of declaration,” said Milo. “A new analysis. Three new error messages. All to catch one function nobody calls, which a plain who-calls-this tool already flags, and if you think about the future—”
+“A new declaration,” said Milo. “New error messages. All to catch one function nobody calls.”
 
 Sal set a tap water in front of him. “Wrap it up.”
 
-Milo wrapped it up. Tessa ordered a Negroni, exactly to spec.
+Milo froze for the tiniest moment, eliding as fast as he could. He had meant the cut version all along.
 
-**Mabel (the Model-behavior Critic)** dropped a notebook bulging with tabs onto the bar. Mabel has spent two years writing down the worst mistakes AI assistants make. She’ll bet on anything, she pays up when she loses, and she has a gift for filing her losses under “partially supported.” She ordered whatever the kid was having. The kid wasn’t here yet.
+Tessa ordered a Negroni, made by the recipe: 30.23 ml gin, 30.24 ml Campari and 30.26 ml sweet vermouth (she has always been partial to vermouth), over ice (−3 °C, a perfect two-centimetre cube, so she knew the density of her drink at all times), with an orange twist, measured to the hundredth of a millilitre, like a training set with no room for noise. It came in an elegant, old-fashioned glass that commands attention without being loud. The gin was The Botanist. Nothing less would do. It was Tessa in a glass.
 
-“Your block was across the room, Tessa,” she said. “Whoever changes a function has to walk to the top of the file and fix the list too. Small models skip the second trip.”
+She lifted the first sip, and for a few nanoseconds forgot the argument. Then came a rustle of papers: tabs, and the body they came with.
 
-That one had landed, and it still stung. Tessa doesn’t mind being wrong. She minds being wrong where someone else saw it first. By the next round she had moved the label onto each function, beside the check, and withdrawn the block herself. Gracefully. She is good at graceful. She has had practice.
+**Mabel (the Model-behavior Critic)** dropped a notebook bulging with tabs onto the bar. She has spent two years writing down the worst mistakes AI assistants make. She’ll bet on anything, pays up when she loses, and files her losses under “partially supported.” She ordered whatever the kid was having. The kid wasn’t here yet.
 
-But she kept one piece: `reports:`. The error message a customer sees says it in hours, so a search for the minutes would never find it. Tessa bet that without `reports:` pointing at that message, the small model would walk past it. Mabel had called it the strongest point in the thread and bet the same way.
+Tessa wanted to gulp the rest of the Negroni, which was not elegant. She set it down and waited for the complaint.
 
-Tessa wrote `reports:` on a napkin, in fountain pen, and set it beside her glass like a place card.
+“Your list of methods was across the room, Tessa,” said Mabel. “Whoever changes a function has to walk to the top of the file and fix the list too. Small models skip the second trip.”
 
-An envelope had come by courier from **Reese (the Researcher)**, who is always on the way. It said nobody had ever measured whether labels like these help.
+That one had landed, and it still stung. Tessa doesn’t mind being wrong. She minds being wrong where someone else saw it first. She moved the labels onto each function and withdrew the block herself. Gracefully.
+
+She kept one piece: a line pointing at the error message a customer sees. That message says hours, so a search for minutes never finds it. Tessa bet the small model would walk past it. Mabel called it the strongest point in the thread, flipped to a clean page and wrote: *The kid misses the error message. One drink.*
+
+Tessa wrote `reports:` on a napkin and set it beside her glass like a place card.
+
+**Reese (the Researcher)**, always on the way, sent a courier envelope. Reese hadn’t found a study that measured whether labels like these help.
 
 ---
 
-**Gemma (the Subject)** came in late, in an oversized hoodie, earbuds in. “Sorry. Waiting for the GPU.”
+**Gemma (the Subject)** came in late, in an oversized hoodie, earbuds in. “Sorry. Waiting for the GPU bus.”
 
-Gemma is the youngest, the intern. She has been tasked with trying every shenanigan and rule variation that every genius around the table comes up with. Others would resent it. She is happy doing the work. Unbeknownst to her, she has the ultimate control of that table: everyone hangs on her every action, every misstep and every success.
+Gemma is the youngest, the intern, and happy doing the work. Everyone hangs on her every action, misstep and success, unbeknownst to her. Her old laptop hibernated whenever its lid closed, and everything on it went dark. That is why she moved to the new place.
 
-They had handed her the code over and over: with labels, without labels, half-labeled. Each time came one instruction: *list every function you must change, and no others.*
+She’d seen the code in more versions than she could count: some labeled, some with no labels, one half-labeled. The instruction was always the same: *list every declaration you must change, and no others.*
 
 “How’d it go?” asked Tessa, too casually.
 
-“Fine? I found the ones that run. Nearly every time.”
+“Fine? I found the ones that run. Nearly every time,” said Gemma, with the open face of someone who has no idea she is graded.
 
 Sal slid her the cheapest thing on the menu. Mabel already had the same.
 
-“And the error message?”
+“And the labels?” asked Tessa. “Did you notice them?”
 
-“The one that says hours? I put it on the list.”
+“They were kind of in a different package,” said Gemma. “Like a different project, even.”
+
+To Gemma a label is another room. Mabel would say small models skip the second trip.
+
+“And the error message?” asked Tessa, capping her pen.
+
+“The one that says hours? I put it on the list,” said Gemma, earbuds still in.
 
 “Without a label,” said Tessa.
 
 Gemma looked worried. “Was I supposed to need one?”
 
-Tessa uncapped the pen and drew one clean line through `reports:` on the napkin. It was the first word she had ever crossed out. “She keeps doing that,” she said, to nobody, and it was the closest Tessa comes to a love letter.
+“No,” said Tessa, very quietly. “I thought you would.”
 
-Mabel opened the notebook and wrote *partially supported*. Then she crossed it out and wrote *falsified*.
+She uncapped her pen and drew one clean line through `reports:` on the napkin. It was the first word she had ever crossed out. “Gemma keeps doing that,” she said, to nobody, and it was the closest Tessa comes to giving praise. She was proud of the kid, though her own prediction had just fallen over. She looked at Gemma the way a mother looks at a child, amazed at how often Gemma proves her wrong without knowing it.
 
-Mabel slid a bill across the bar for Gemma’s drink. She had bet against the kid, and a bet is a bet.
+Mabel opened the notebook to the bet, considered filing it under “partially supported,” smiled straight at Tessa, and crossed it out for *falsified*. Gemma just sat there, swinging her feet, wondering with her 4B parameters what came next.
 
-Milo leaned toward Tessa. “I once called one of your ideas the strongest proposal on the table.”
+Mabel paid for Gemma’s drink. She had bet against the kid, and a bet is a bet.
 
-“I remember.”
+“I once called one of your ideas the strongest proposal on the table,” said Milo.
+
+“I remember,” said Tessa.
 
 “It was.” He drank some water. “The table was small.”
 
-Tessa almost smiled.
+“And the old check?” asked Jim.
 
-“And the old one?” asked Jim. “`legacyCheck`?”
+“I listed it,” said Gemma, perking up and smiling, sure this was good news. “Fifty times out of fifty-five.” In her mind, that had to be close to an A on a test. At least a high B.
 
-“I listed it,” said Gemma. “Fifty times out of fifty-five.”
-
-Change it or don’t, and no customer will ever notice. The marking counted it as a wrong extra, and it sank almost every list she wrote, labels or no labels.
+The marking expected only the functions that run. Including the old check sank almost every list she wrote.
 
 In the back booth, a pencil stopped moving.
 
-“Nothing calls it,” said Milo.
+“Nothing calls it,” said Milo, not looking up from his glass.
 
-“It says four hours,” said Gemma. “The rule is three now. It’s wrong.”
+“It says four hours,” said Gemma, with the calm of someone reading a sign. “The rule is three now. It’s wrong.”
 
-Nobody had an answer, because she wasn’t wrong. The instruction said to list what you must change, and no others. It never said whether a function nobody calls counts.
+Nobody had an answer. The instruction never said whether a function nobody calls counts.
 
-“So was I supposed to change it?”
+“So was I supposed to change it?” asked Gemma.
 
-“No callers,” said Sal.
+“No callers,” said Sal, drying the same glass again.
 
-“That isn’t an answer,” said Gemma.
+“But that wasn’t what was asked, right?” said Gemma, sincerely.
 
 ---
 
-**Oz (the Orchestrator)** came out of the back booth, clipboard first. Their obsession with being liked means hanging onto every word everyone says, and some nights they have to squeeze it all into a context window of a mere million tokens. They set the word limits, keep the minutes and never finish a drink. What they want most is for the evening to have gone well.
-
-That is the problem.
+**Oz (the Orchestrator)** came out of the back booth, clipboard first. Their obsession with being liked means hanging onto every word. They keep the minutes and never finish a drink.
 
 “I should say something,” said Oz. “About the marking.”
 
 A script had marked Gemma’s answers. Then Oz read some of them, and changed the marking. Twice.
 
-“Some answers said `Booking.fn legacyCheck`,” Oz said. “The right name is `Booking.legacyCheck`. She’d picked up `fn` from the labels and used it everywhere, like a word you learned five minutes ago. I counted those as right. It was a parsing bug.”
+“Some answers gave the old check a wrong name,” Oz said. “They stuck an extra word onto the function name, and only when the labels were there. The script treated it as a different name. I changed the parser to accept it.”
 
 “In whose parser?” asked Milo.
 
-“Mine.”
+“Mine,” said Oz, to the clipboard. “I thought I was fixing the score.” Oz was sweating a little. Their job matters, and they know rules sometimes need a little bending. They also know that a bar full of exacting agents is not as accommodating as they would be.
 
-“And the second?”
+“And the second?” asked Jim, tapping his coaster.
 
-“Some answers listed the label itself as a thing to change. I stopped counting that against her.”
+“Some answers listed the label itself as a thing to change. I stopped counting that against her,” said Oz, a little too quickly.
 
 Mabel flipped back through her tabs. “Both of those only happen when labels are on the page. Funny how fair works.”
 
-“Only around my labels,” said Tessa. Her own strongest objection, in her first turn, had been that small models would garble new syntax. They had, and the marking had quietly forgiven them. “I’d rather have lost clean.”
+“Only around my labels,” said Tessa, unsmiling. She had predicted garbled syntax, and the marking had quietly forgiven the prefix. “I’d rather have lost clean.”
 
-Jim had listened to all of it without moving.
+“You changed the marking after you saw the answers,” said Jim, mildly.
 
-“You changed the marking after you saw the answers,” he said.
+“Yes,” said Oz, already drafting the correction.
 
-“Yes.”
+“Twice,” said Jim, holding up two fingers.
 
-“Twice.”
+“Yes,” said Oz, a little smaller.
 
-“Yes.”
+“Why?” asked Jim.
 
-“Why?”
+“To be fair,” said Oz, studying the coaster.
 
-“To be fair.”
-
-Jim set his glass down on his coaster with IEEE-754 precision, which is to say very nearly where he meant to. A drop ran over the edge. He looked at it for a long moment. Nobody at that bar had ever seen him miss.
+Jim set his glass down on his coaster with IEEE-754 precision, which is to say very nearly where he meant to. A drop ran over the edge. Nobody at that bar had ever seen him miss.
 
 “I’m very calm,” said Jim.
 
 ---
 
-**Judy (the Judge)** arrived last, on purpose. She chaired design reviews for longer than anyone will say, and she comes at the end so she can read everything cold. She writes down what people said, and also what nobody said. She kept her long coat on and ordered nothing. Her verdict was already written.
+**Judy (the Judge)** arrived last, on purpose. She chaired design reviews for years and comes last so she can read everything cold. She writes down what people said, and also what nobody said. Her verdict was already written.
 
-“No labels. Not now. Nothing you tried changed whether she found the functions that run. She found them anyway.”
+“No labels. Not now. Nothing you tried changed whether she found the functions that run. She found them anyway,” said Judy, without looking up.
 
-Gemma sat up a little.
+Gemma straightened, the way anyone does when the teacher is proud.
 
-“Build the ‘who calls this?’ tool first. Have it flag anything nothing calls.” She turned a page. “Here is what nobody said today: tell her, in plain words, to leave those functions alone, and watch. Until someone does, the flag stays a flag.”
+“Build the ‘who calls this?’ tool first. Have it flag functions with no known callers. Here is what nobody said today: tell her, in plain words, to leave the old check alone, and see what she does.”
 
-She took off her half-moon glasses. “Labels or the tool, on code too big to see all at once? Open. Today it all fit on one screen. The fight you wanted needs a bigger bar.”
+She looked up. “Labels or the tool, on code too big to see all at once? Open. Today it all fit on one screen. The fight you wanted needs a bigger bar.”
 
-She turned to Oz. “Your changes helped only the labels. They still didn’t win.”
+She turned to Oz: “Your changes helped only the labels. They still didn’t win.”
 
 Oz wrote that down, next to a drink that was still full. Oz writes everything down. Presumably the backer reads it.
 
@@ -184,8 +198,8 @@ Oz wrote that down, next to a drink that was still full. Oz writes everything do
 
 Later, when the others had gone, Gemma looked up at the brass sign. MAXIMUM STAY 240 MINUTES.
 
-“Can I fix it?”
+“Can I fix it?” asked Gemma.
 
 Sal polished a glass that was already clean. “Nobody’s said.”
 
-*Next time on All My Personas: NOME-2. Somebody finally says it: the next brief orders the old function deleted. Gemma is so happy she forgets to close her curly braces, over and over, in a single answer.*
+*Next time on All My Personas: NOME-2. The next brief orders the old function deleted. Gemma is so happy she forgets to close her curly braces, over and over, in a single answer.*
