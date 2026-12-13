@@ -6,7 +6,7 @@
     <link>{{ site.BaseURL }}</link>
     <description>{{ site.Params.description }}</description>
     <language>{{ site.LanguageCode }}</language>
-    <atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml"/>
+    <atom:link href="{{ with .OutputFormats.Get "rss" }}{{ .Permalink }}{{ end }}" rel="self" type="application/rss+xml"/>
     {{- with $episodes }}<lastBuildDate>{{ (index . 0).Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}
     {{- range $episodes }}
     <item>

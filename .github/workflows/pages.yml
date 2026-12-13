@@ -24,12 +24,25 @@ jobs:
         run: |
           wget -q -O "${RUNNER_TEMP}/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.deb"
           sudo dpkg -i "${RUNNER_TEMP}/hugo.deb"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
+      - name: Feed smoke test (synthetic episode, not deployed)
+        run: |
+          smoke="${RUNNER_TEMP}/smoke"
+          cp -r . "$smoke"
+          mkdir -p "$smoke/content/episodes"
+          cp tests/feed-fixture.md "$smoke/content/episodes/episode-99.md"
+          hugo --source "$smoke" --destination "$smoke/public" --quiet
+          grep -q '<item>' "$smoke/public/index.xml"
+          grep -q 'content:encoded><!\[CDATA\[' "$smoke/public/index.xml"
+          grep -q 'only the full text carries this line' "$smoke/public/index.xml"
+          grep -q 'atom:link href="https://allmypersonas.com/index.xml"' "$smoke/public/index.xml"
+          grep -q 'Episode 99: Feed Check' "$smoke/public/index.html"
+          test -f "$smoke/public/episodes/episode-99/index.html"
       - name: Build
         run: hugo --minify --baseURL "https://allmypersonas.com/"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./public
 
@@ -41,4 +54,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
