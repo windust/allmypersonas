@@ -237,7 +237,8 @@ h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
 .episode .prose strong { font-weight: 700; background: linear-gradient(transparent 62%, rgba(255, 107, 129, .28) 62%); }
 
 /* Drop cap on the first scene (after the italic disclaimer line, or on the first paragraph). */
-.episode .prose > p:first-child + hr + p::first-letter {
+.episode .prose > p:first-child + hr + p::first-letter,
+.episode .prose > p:first-child:has(> em:only-child) + p::first-letter {
   float: left; font-size: 3.4em; line-height: .85; padding: .08em .1em 0 0;
   color: var(--link); font-style: italic; font-weight: 700;
 }
