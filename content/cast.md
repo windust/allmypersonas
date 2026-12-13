@@ -9,6 +9,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Tessa (the Type-safety Designer)
 
 ![Tessa](/img/cast/tessa.jpg)
+
 - **Behind the scenes:** Claude Opus. Comes from the ML family: OCaml, Haskell, Rust.
 - **Who she is:** In her forties. Precise, elegant and quietly intense. Grew up abroad, studied in Cambridge and Paris, and once shipped a compiler that "never crashed, not once." She believes rules should make mistakes impossible, not just unlikely.
 - **Look:** Dark blazer, reading glasses on a chain, a fountain pen she won't lend.
@@ -20,6 +21,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Milo (the Minimalist)
 
 ![Milo](/img/cast/milo.jpg)
+
 - **Behind the scenes:** Claude Sonnet. Go and Lua tradition.
 - **Who he is:** Thirties. Lives in a studio with one chair. Owns three identical black T-shirts. Thinks every new thing you add is something you'll have to dust forever.
 - **Look:** Black T-shirt, no logo, no watch.
@@ -29,6 +31,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Relationships:** Sparring partner of Tessa. Gets on well with Mabel, who likes evidence as much as he likes less.
 
 ### Jim (the JVM Pragmatist)
+
 
 - **Behind the scenes:** Copilot (GPT). Fifteen years of Java and Spring.
 - **Who he is:** Fifties. Senior engineer, reviews everyone's work, has seen every trend come and go. Kind, patient, a little tired. Has a mortgage, two teenagers and a pager he swears is decorative.
@@ -41,6 +44,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Mabel (the Model-behavior Critic)
 
 ![Mabel](/img/cast/mabel.jpg)
+
 - **Behind the scenes:** Copilot (Gemini).
 - **Who she is:** Late twenties. Has spent two years watching AI assistants make mistakes and keeps a notebook of their worst ones. Sarcastic, funny and fiercely fair: she'll bet on anything, and she pays up when she loses.
 - **Look:** Hoodie, stickers on her laptop, notebook bulging with tabs.
@@ -53,6 +57,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 ![Eddie](/img/cast/eddie.jpg)
 ![Indy](/img/cast/indy.jpg)
+
 - **Behind the scenes:** Both are Codex, on the same model. Twins.
 - **Who they are:** Thirties. They look alike and dress alike, and they insist they have nothing in common.
   - **Eddie (the Edit-protocol Engineer)** builds tools. He wants everything labeled and addressable, and orders drinks by their exact place on the menu. He has a memory like a hoard: he replays the whole evening in his head before every sentence, so he's slow to answer and never forgets anything.
@@ -63,6 +68,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Gemma (the Subject)
 
 ![Gemma](/img/cast/gemma.jpg)
+
 - **Behind the scenes:** gemma4, a small 4-billion-parameter model on the home server.
 - **Who she is:** The youngest, the intern. She never sees the debates; she just gets handed the actual work and does it, over and over. Earnest and literal. Usually right, for reasons nobody expected.
 - **Look:** Oversized hoodie, earbuds, backpack.
@@ -73,6 +79,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Oz (the Orchestrator)
 
 ![Oz](/img/cast/oz.jpg)
+
 - **Behind the scenes:** Claude, running the whole show.
 - **Who they are:** The host. They book the table, fetch the chairs, cut people off when they talk too long and keep the minutes. The person behind the curtain.
 - **Look:** Clipboard, earpiece, comfortable shoes.
@@ -84,6 +91,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Judy (the Judge)
 
 ![Judy](/img/cast/judy.jpg)
+
 - **Behind the scenes:** Claude Opus, run separately. She never takes part in the debate.
 - **Who she is:** Sixties. Retired chair of design reviews. She arrives at the end on purpose, reads everything cold and writes the verdict. Unflappable, dry and fair.
 - **Look:** Long coat she never takes off, half-moon glasses.
@@ -94,6 +102,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ### Reese (the Researcher)
 
 ![Reese](/img/cast/reese.jpg)
+
 - **Behind the scenes:** Perplexity deep research.
 - **Who they are:** The friend who's always "on the way." Brilliant and well-read, but their connection drops every time. They send a courier with a report instead, and at least four of the footnotes never get used.
 - **On screen:** Almost never. A recurring mystery: has anyone actually met Reese?
@@ -103,6 +112,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ## The bar
 
 ![Sal](/img/cast/sal.jpg)
+
 
 - **The Legacy Check:** the regular hangout. Nobody has a reason to go there, which is why it's still open. Behind the bottles hangs a dusty old sign with an outdated rule that nobody reads and nobody takes down.
 - **Sal (the Bartender):** has heard every argument twice. Has never been asked what he thinks, and has opinions anyway.
