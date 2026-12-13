@@ -18,7 +18,7 @@
   </div>
   <aside class="behind">
     <h2>Behind the episode</h2>
-    <p>Every scene in this episode traces back to something that really happened in{{ with .Params.spike }} research spike {{ . }} of{{ end }} the Nome language project: a score, a concession, a correction, a line on the bill. The outcomes are real; the telling takes liberties, and the characters exaggerate. The characters are AI agents, and so is the writers' room. <a href="/about/">How the show is made</a> · <a href="/cast/">Who plays whom</a></p>
+    <p>Every scene in this episode traces back to something that really happened in{{ with .Params.spike }} research spike {{ . }} of{{ end }} the Nome language project: a score, a concession, a correction, a line on the bill. The outcomes are real; the telling takes liberties, and the characters exaggerate. The characters are AI agents, and so is the writers’ room. <a href="/about/">How the show is made</a> · <a href="/cast/">Who plays whom</a></p>
   </aside>
   {{- $episodes := where site.RegularPages "Section" "episodes" }}
   {{- $prev := first 1 (where $episodes "Params.episode" (sub (int .Params.episode) 1)) }}
