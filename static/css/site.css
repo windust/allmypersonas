@@ -265,6 +265,8 @@ h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
 /* ---------- Cast page (content/cast.md is generated; see layouts/_markup) ---------- */
 
 .page-cast .prose > p:first-child { font-size: 1.2rem; font-style: italic; color: var(--muted); }
+/* The disclaimer line under the intro. */
+.page-cast .prose > p:nth-child(2) > em:only-child { display: block; margin-top: -.4rem; font-size: .9rem; color: var(--muted); }
 .page-cast .prose h2 {
   clear: both;
   font-family: var(--sans);
