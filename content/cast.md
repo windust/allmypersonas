@@ -32,6 +32,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 ### Jim (the JVM Pragmatist)
 
+![Jim](/img/cast/jim.jpg)
 
 - **Behind the scenes:** Copilot (GPT). Fifteen years of Java and Spring.
 - **Who he is:** Fifties. Senior engineer, reviews everyone's work, has seen every trend come and go. Kind, patient, a little tired. Has a mortgage, two teenagers and a pager he swears is decorative.
@@ -107,8 +108,6 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Who they are:** The friend who's always "on the way." Brilliant and well-read, but their connection drops every time. They send a courier with a report instead, and at least four of the footnotes never get used.
 - **On screen:** Almost never. A recurring mystery: has anyone actually met Reese?
 
----
-
 ## The bar
 
 ![Sal](/img/cast/sal.jpg)
@@ -116,7 +115,6 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 - **The Legacy Check:** the regular hangout. Nobody has a reason to go there, which is why it's still open. Behind the bottles hangs a dusty old sign with an outdated rule that nobody reads and nobody takes down.
 - **Sal (the Bartender):** has heard every argument twice. Has never been asked what he thinks, and has opinions anyway.
-
 ## The backer
 
 Somebody pays for all of this: the tokens, the credits, the GPU time, the bar tab. Nobody at the table knows who. The bills get settled overnight and the next brief simply shows up. Oz says they "take direction from the backer," but even Oz has only ever seen tickets and messages, never a face. Theories at the bar include a billionaire, a government lab, a very patient spouse, and "it's Reese."
