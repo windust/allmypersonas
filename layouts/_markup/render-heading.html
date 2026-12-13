@@ -1,0 +1,18 @@
+{{- /*
+  On the cast page, "### Tessa (the Type-safety Designer)" becomes a heading with id="tessa",
+  the name and the role in separate spans. "### Eddie and Indy (...)" gets id="eddie" plus an
+  empty anchor id="indy", so /cast/#indy works too. Every other heading renders as usual.
+*/ -}}
+{{- $isCast := false }}
+{{- with .Page.File }}{{ $isCast = eq .ContentBaseName "cast" }}{{ end }}
+{{- if and $isCast (eq .Level 3) (strings.Contains .PlainText " (") }}
+  {{- $name := index (split .PlainText " (") 0 }}
+  {{- $role := strings.TrimSuffix ")" (strings.TrimPrefix (printf "%s (" $name) .PlainText) }}
+  {{- $names := split $name " and " }}
+  {{- $id := index $names 0 | lower | anchorize -}}
+<h3 id="{{ $id }}" class="character">
+  {{- range after 1 $names }}<span class="anchor" id="{{ . | lower | anchorize }}"></span>{{ end -}}
+  <span class="name">{{ $name }}</span> <span class="role">{{ $role }}</span></h3>
+{{- else -}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ .Text }}</h{{ .Level }}>
+{{- end -}}

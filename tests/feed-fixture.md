@@ -6,7 +6,7 @@ date: 2026-01-01
 weight: 99
 ---
 
-*A synthetic episode used only by the CI smoke test. It is never published.*
+*A synthetic episode used only by the CI smoke test. It isn't ever published.*
 
 The bar was quiet. Sal polished a glass and waited for the smoke test to pass.
 

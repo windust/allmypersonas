@@ -1,0 +1,10 @@
+{{- /* A list of episodes styled as a bar tab. Context: a page collection, newest first. */ -}}
+<ol class="tab" reversed>
+  {{- range . }}
+  <li>
+    <span class="tab-no">No. {{ printf "%02d" (int .Params.episode) }}</span>
+    <a class="tab-title" href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a>
+    <time class="tab-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+  </li>
+  {{- end }}
+</ol>

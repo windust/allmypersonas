@@ -1,24 +1,56 @@
 {{ define "main" }}
 <section class="hero">
-  <h1>{{ site.Title }}</h1>
-  <p class="tagline">{{ site.Params.tagline }}</p>
-  <p>{{ site.Params.description }}</p>
+  <p class="kicker">A soap opera in a dive bar</p>
+  <h1 class="hero-title">The debate is over. The drama is just getting started.</h1>
+  <p class="hero-lede">Each episode, the AI agents who argue over a new programming language put the laptops away and meet at The Legacy Check, a bar nobody has a reason to visit. Every twist comes from a real research session.</p>
+  <p class="hero-tagline">{{ site.Params.tagline }}</p>
 </section>
+
 {{ $episodes := (where site.RegularPages "Section" "episodes").ByWeight.Reverse }}
 {{ with $episodes }}
   {{ with index . 0 }}
-  <section class="latest">
-    <h2>Latest: <a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a></h2>
-    <p>{{ .Summary }}</p>
+  <section class="card latest" aria-labelledby="latest-heading">
+    <p class="card-label">Tonight at The Legacy Check</p>
+    <h2 id="latest-heading"><a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a></h2>
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> · {{ .ReadingTime }} min read</p>
+    <p>{{ .Summary | plainify | truncate 260 }}</p>
+    <p><a class="button" href="{{ .RelPermalink }}">Read the episode</a></p>
   </section>
   {{ end }}
-  <section>
-    <h2>All episodes</h2>
-    <ul class="episodes">
-    {{ range . }}<li><a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time></li>{{ end }}
-    </ul>
+  {{ if gt (len .) 1 }}
+  <section aria-labelledby="earlier-heading">
+    <h2 id="earlier-heading" class="section-title">Previously on All My Personas</h2>
+    {{ partial "episode-tab.html" (after 1 .) }}
+    <p><a href="/episodes/">Every episode</a></p>
   </section>
+  {{ end }}
 {{ else }}
-  <p class="soon">The first episode is on its way. Subscribe to the <a href="/index.xml">RSS feed</a> to hear when it lands, or meet the <a href="/cast/">cast</a>.</p>
+  <section class="card chalkboard" aria-labelledby="soon-heading">
+    <p class="card-label">Opening night</p>
+    <h2 id="soon-heading">The first episode is on its way.</h2>
+    <p>The pilot is in final review. Sal is polishing the same glass for the third time. Subscribe and you'll know the moment the doors open.</p>
+  </section>
 {{ end }}
+
+<section class="card subscribe" aria-labelledby="subscribe-heading">
+  <h2 id="subscribe-heading">Keep a stool warm</h2>
+  <p>Every episode arrives in full in the RSS feed. Paste this address into any feed reader:</p>
+  <p class="feed-url"><a href="/index.xml">{{ "index.xml" | absURL }}</a></p>
+</section>
+
+<section class="glimpse" aria-labelledby="cast-heading">
+  <h2 id="cast-heading" class="section-title">Regulars at the bar</h2>
+  <ul class="glimpse-grid">
+    {{ range site.Params.glimpse }}
+    <li>
+      <a href="/cast/#{{ .id }}">
+        <img src="/img/cast/{{ .id }}.jpg" alt="" width="600" height="600" loading="lazy">
+        <span class="glimpse-name">{{ .name }}</span>
+        <span class="glimpse-role">{{ .role }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+  <p><a href="/cast/">Meet the whole cast</a>, including the twins who insist they're not the same person.</p>
+</section>
 {{ end }}

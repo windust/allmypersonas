@@ -1,23 +1,63 @@
 <!DOCTYPE html>
-<html lang="{{ site.LanguageCode }}">
+<html lang="{{ site.Language.Locale }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ site.Params.description }}">
+  {{- $title := site.Title }}
+  {{- if not .IsHome }}
+    {{- $title = .Title }}
+    {{- with .Params.episode }}{{ $title = printf "Episode %v: %s" . $.Title }}{{ end }}
+    {{- $title = printf "%s · %s" $title site.Title }}
+  {{- end }}
+  {{- $desc := site.Params.description }}
+  {{- with .Description }}{{ $desc = . }}{{ else }}{{ with .Params.episode }}{{ $desc = printf "Episode %v of All My Personas. %s" . site.Params.description }}{{ end }}{{ end }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="/index.xml">
+  <meta name="theme-color" content="#1f1410">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:type" content="{{ if .Params.episode }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ site.Params.shareImage | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.Params.shareImageAlt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $title }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ site.Params.shareImage | absURL }}">
 </head>
 <body>
+  <a class="skip" href="#content">Skip to content</a>
   <header class="masthead">
-    <a class="show" href="/">{{ site.Title }}</a>
-    <nav><a href="/episodes/">Episodes</a> <a href="/cast/">Cast</a> <a href="/index.xml">RSS</a></nav>
+    <div class="masthead-inner">
+      <a class="brand" href="/"><img src="/img/logo.svg" alt="All My Personas" width="330" height="64"></a>
+      <nav aria-label="Main">
+        {{- $current := . }}
+        {{- $hasEpisodes := where site.RegularPages "Section" "episodes" }}
+        {{- range site.Menus.main }}
+        {{- if or (ne .Identifier "episodes") $hasEpisodes }}
+        <a href="{{ .URL }}"{{ if hasPrefix $current.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{- end }}
+        {{- end }}
+        <a class="rss" href="/index.xml">RSS</a>
+      </nav>
+    </div>
   </header>
-  <main>
+  <main id="content">
     {{ block "main" . }}{{ end }}
   </main>
-  <footer>
-    <p><em>{{ site.Params.tagline }}</em></p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-tagline">{{ site.Params.tagline }}</p>
+      <p>A comic soap opera. The characters are AI agents, and the episodes are written by AI agents from real research transcripts. <a href="/about/">How the show is made</a>.</p>
+      <p><a href="/index.xml">Subscribe via RSS</a> · No trackers, no cookies, no ads.</p>
+    </div>
   </footer>
 </body>
 </html>

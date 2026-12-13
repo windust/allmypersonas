@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 64" role="img" aria-label="All My Personas">
+  <title>All My Personas</title>
+  <g transform="translate(4 8)">
+    <path d="M2 4h40L22 26z" fill="#e0a43a"/>
+    <path d="M22 26v18M12 46h20" stroke="#e0a43a" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M30 -2L22 14" stroke="#f6efe1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="24" cy="11" r="5" fill="#ff6b81"/>
+  </g>
+  <text x="60" y="36" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-style="italic" font-weight="700" font-size="30" fill="#f6efe1">All My Personas</text>
+  <rect x="61" y="43" width="120" height="2.5" fill="#ff6b81"/>
+  <text x="61" y="58" font-family="system-ui,-apple-system,'Segoe UI','DejaVu Sans',sans-serif" font-weight="700" font-size="9.5" letter-spacing="2.4" fill="#e0a43a">AT THE LEGACY CHECK</text>
+</svg>

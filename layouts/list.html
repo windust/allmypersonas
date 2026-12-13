@@ -1,6 +1,16 @@
 {{ define "main" }}
-<h1>Episodes</h1>
-<ul class="episodes">
-{{ range .Pages.ByWeight.Reverse }}<li><a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time></li>{{ else }}<li>The first episode is on its way.</li>{{ end }}
-</ul>
+<header class="page-header">
+  <p class="kicker">The tab so far</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede">Every evening at The Legacy Check, newest first. Each one comes from one research session; each one stands on its own, mostly.</p>
+</header>
+{{ with .Pages.ByWeight.Reverse }}
+  <div class="receipt">
+    {{ partial "episode-tab.html" . }}
+    <p class="receipt-foot">Who won? Open.</p>
+  </div>
+{{ else }}
+  <p class="card chalkboard">The first episode is on its way.</p>
+{{ end }}
+{{ partial "subscribe.html" . }}
 {{ end }}

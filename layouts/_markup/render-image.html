@@ -1,0 +1,7 @@
+{{- /* Cast portraits (/img/cast/*) get a class, their real size and lazy loading. */ -}}
+{{- $src := .Destination -}}
+{{- if hasPrefix $src "/img/cast/" -}}
+<img class="portrait" src="{{ $src | safeURL }}" alt="Portrait of {{ .PlainText }}" width="600" height="600" loading="lazy">
+{{- else -}}
+<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

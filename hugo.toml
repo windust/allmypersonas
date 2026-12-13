@@ -1,11 +1,56 @@
 baseURL = "https://allmypersonas.com/"
 title = "All My Personas"
-languageCode = "en-us"
+locale = "en-us"
 disableKinds = ["taxonomy", "term"]
 
 [params]
 tagline = "Who won? Open."
 description = "A soap opera about the AI agents who argue over a programming language, then meet at a bar called The Legacy Check."
+shareImage = "/img/share.jpg"
+shareImageAlt = "All My Personas: illustrated portraits of the cast on a dark bar-wood background, with the tagline Who won? Open."
+
+# The cast glimpse on the home page. Each id is an anchor on /cast/ (see layouts/_markup/render-heading.html).
+[[params.glimpse]]
+name = "Gemma"
+role = "the Subject"
+id = "gemma"
+[[params.glimpse]]
+name = "Tessa"
+role = "the Type-safety Designer"
+id = "tessa"
+[[params.glimpse]]
+name = "Milo"
+role = "the Minimalist"
+id = "milo"
+[[params.glimpse]]
+name = "Mabel"
+role = "the Model-behavior Critic"
+id = "mabel"
+[[params.glimpse]]
+name = "Oz"
+role = "the Orchestrator"
+id = "oz"
+[[params.glimpse]]
+name = "Judy"
+role = "the Judge"
+id = "judy"
+
+[menus]
+[[menus.main]]
+name = "Episodes"
+identifier = "episodes"
+url = "/episodes/"
+weight = 10
+[[menus.main]]
+name = "Cast"
+identifier = "cast"
+url = "/cast/"
+weight = 20
+[[menus.main]]
+name = "About"
+identifier = "about"
+url = "/about/"
+weight = 30
 
 [outputs]
 home = ["html", "rss"]
