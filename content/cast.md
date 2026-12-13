@@ -118,8 +118,9 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 ![Sal](/img/cast/sal.jpg)
 
-
 - **Who he is:** has heard every argument twice. Has never been asked what he thinks, and has opinions anyway.
 ## The backer
+
+![the backer](/img/cast/backer.jpg)
 
 Somebody pays for all of this: the tokens, the credits, the GPU time, the bar tab. Nobody at the table knows who. The bills get settled overnight and the next brief simply shows up. Oz says they "take direction from the backer," but even Oz has only ever seen tickets and messages, never a face. Theories at the bar include a billionaire, a government lab, a very patient spouse, and "it's Reese."
