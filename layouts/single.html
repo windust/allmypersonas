@@ -10,6 +10,9 @@
       {{- with .Params.spike }} · From research spike {{ . }}{{ end }}
     </p>
   </header>
+  {{- with .Params.image }}
+  <img class="episode-art" src="{{ . }}" alt="Illustration for Episode {{ $.Params.episode }}: {{ $.Title }}" width="1200" height="630">
+  {{- end }}
   <div class="prose">
     {{ .Content }}
   </div>

@@ -23,14 +23,16 @@
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:type" content="{{ if .Params.episode }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:image" content="{{ site.Params.shareImage | absURL }}">
+  {{- $shareImage := .Params.image | default site.Params.shareImage }}
+  {{- $shareAlt := cond (isset .Params "image") (printf "Illustration for Episode %v: %s" .Params.episode .Title) site.Params.shareImageAlt }}
+  <meta property="og:image" content="{{ $shareImage | absURL }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ site.Params.shareImageAlt }}">
+  <meta property="og:image:alt" content="{{ $shareAlt }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ $title }}">
   <meta name="twitter:description" content="{{ $desc }}">
-  <meta name="twitter:image" content="{{ site.Params.shareImage | absURL }}">
+  <meta name="twitter:image" content="{{ $shareImage | absURL }}">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>

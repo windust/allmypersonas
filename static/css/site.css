@@ -219,6 +219,7 @@ h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
 .episode-header { text-align: center; margin: 1rem 0 2.5rem; }
 .episode-header h1 { font-size: clamp(2.2rem, 6vw, 3rem); }
 .episode-header .meta { margin-top: .5rem; }
+.episode-art { display: block; width: 100%; height: auto; margin: 0 0 2rem; border-radius: 6px; border: 1px solid var(--rule); }
 
 .prose > p:first-child > em:only-child { display: block; text-align: center; color: var(--muted); font-size: 1rem; }
 .prose p { margin: 0 0 1.1em; hyphens: auto; }
