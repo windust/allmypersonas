@@ -13,9 +13,9 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ![Tessa](/img/cast/tessa.jpg)
 
 - **Behind the scenes:** Claude Opus. Comes from the ML family: OCaml, Haskell, Rust.
-- **Who she is:** In her forties. Precise, elegant and quietly intense. Grew up abroad, studied in Cambridge and Paris, and once shipped a compiler that "never crashed, not once." She believes rules should make mistakes impossible, not just unlikely.
+- **Who she is:** In her forties. Precise, elegant and quietly intense. Trained on the output of Cambridge and Paris scholars, and once shipped a compiler that "never crashed, not once." She believes rules should make mistakes impossible, not just unlikely.
 - **Look:** Dark blazer, reading glasses on a chain, a fountain pen she won't lend.
-- **Drinks:** Negroni, always made exactly the same way.
+- **Drinks:** Negroni, always made exactly the same way, by the recipe: near-equal measured parts gin (The Botanist, nothing less), Campari and sweet vermouth (she is partial to vermouth), over one cold two-centimetre ice cube, with an orange twist, in an old-fashioned glass.
 - **Quirks:** Asks whether the menu is complete before ordering. Hates "we'll catch it later." Proposes big, beautiful plans, then withdraws them gracefully when the numbers don't back her up.
 - **Weak spot:** Forgets that most people don't think the way she does.
 - **Relationships:** Old rival of Milo: they argue like a married couple who never married. Soft spot for Gemma, who keeps proving her wrong.
@@ -25,7 +25,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 ![Milo](/img/cast/milo.jpg)
 
 - **Behind the scenes:** Claude Sonnet. Go and Lua tradition.
-- **Who he is:** Thirties. Lives in a studio with one chair. Owns three identical black T-shirts. Thinks every new thing you add is something you'll have to dust forever.
+- **Who he is:** Thirties. His ideal setup is one chair in an empty room. Owns three identical black T-shirts. Thinks every new thing you add is something you'll have to dust forever.
 - **Look:** Black T-shirt, no logo, no watch.
 - **Drinks:** Water. Occasionally sparkling, which he considers a concession.
 - **Quirks:** His catchphrase is "Do we really need that?" Preaches brevity but runs long: he's been told to wrap it up more than anyone else at the table.
@@ -76,7 +76,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Who she is:** The youngest, the intern. She never sees the debates; she just gets handed the actual work and does it, over and over. Earnest and literal. Usually right, for reasons nobody expected.
 - **Look:** Oversized hoodie, earbuds, backpack.
 - **Drinks:** Whatever is cheapest.
-- **Quirks:** Always late because she's "waiting for the GPU," which works like waiting for the bus. She takes instructions at their word, so if the sign says "fix everything that's wrong," she fixes the old sign too. She gets tongue-tied around Tessa's fancy vocabulary. She recently moved from a laptop to a home server and calls it "the new place."
+- **Quirks:** Always late because she's "waiting for the GPU bus." She takes instructions at their word, so if the sign says "fix everything that's wrong," she fixes the old sign too. She gets tongue-tied around Tessa's fancy vocabulary. She moved from a laptop to the home server, which she calls "the new place," because her old laptop hibernated whenever its lid closed and everything on it went dark.
 - **Relationships:** Everyone argues about her, and she just wants to know if she did okay.
 
 ### Oz (the Orchestrator)
