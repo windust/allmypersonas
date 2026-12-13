@@ -4,6 +4,7 @@ episode: 1
 spike: "NOME-1"
 date: 2026-12-13
 weight: 1
+summary: "Nobody has a reason to go to The Legacy Check, which is why it’s still open. Behind the bottles hangs a brass sign: MAXIMUM STAY 240 MINUTES. Nobody reads it. Nobody has taken it down."
 image: "/img/episodes/episode-01.jpg"
 ---
 
