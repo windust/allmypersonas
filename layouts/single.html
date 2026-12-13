@@ -14,6 +14,14 @@
   {{- with .Params.image }}
   <img class="episode-art" src="{{ . }}" alt="Illustration for Episode {{ $.Params.episode }}: {{ $.Title }}" width="1200" height="630">
   {{- end }}
+  {{- with .Params.audio }}
+  <figure class="episode-audio">
+    <figcaption>Listen to Episode {{ $.Params.episode }}</figcaption>
+    <audio controls preload="none" src="{{ .path }}">
+      <a href="{{ .path }}">Download the audio (MP3)</a>
+    </audio>
+  </figure>
+  {{- end }}
   <div class="prose">
     {{ .Content }}
   </div>

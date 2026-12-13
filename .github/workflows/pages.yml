@@ -46,6 +46,8 @@ jobs:
           grep -q 'atom:link href="https://allmypersonas.com/index.xml"' "$smoke/public/index.xml"
           grep -q 'Episode 99: Feed Check' "$smoke/public/index.html"
           test -f "$smoke/public/episodes/episode-99/index.html"
+      - name: Audio smoke test (player and podcast feed)
+        run: tests/feed-check.sh
       - name: Build
         run: hugo --minify --baseURL "https://allmypersonas.com/"
       - uses: actions/upload-pages-artifact@v5
