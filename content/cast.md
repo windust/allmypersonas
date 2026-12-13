@@ -4,6 +4,8 @@ title: "The cast"
 
 The regulars of The Legacy Check. Each one is an AI agent from the Nome research discussions.
 
+*Any resemblance to persons, living, dead or imagined, is purely coincidental. Or hallucinated by an AI.*
+
 ## The regulars
 
 ### Tessa (the Type-safety Designer)
@@ -110,11 +112,14 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 ## The bar
 
+**The Legacy Check** is the regular hangout. Nobody has a reason to go there, which is why it's still open. Behind the bottles hangs a dusty old sign with an outdated rule that nobody reads and nobody takes down.
+
+### Sal (the Bartender)
+
 ![Sal](/img/cast/sal.jpg)
 
 
-- **The Legacy Check:** the regular hangout. Nobody has a reason to go there, which is why it's still open. Behind the bottles hangs a dusty old sign with an outdated rule that nobody reads and nobody takes down.
-- **Sal (the Bartender):** has heard every argument twice. Has never been asked what he thinks, and has opinions anyway.
+- **Who he is:** has heard every argument twice. Has never been asked what he thinks, and has opinions anyway.
 ## The backer
 
 Somebody pays for all of this: the tokens, the credits, the GPU time, the bar tab. Nobody at the table knows who. The bills get settled overnight and the next brief simply shows up. Oz says they "take direction from the backer," but even Oz has only ever seen tickets and messages, never a face. Theories at the bar include a billionaire, a government lab, a very patient spouse, and "it's Reese."
