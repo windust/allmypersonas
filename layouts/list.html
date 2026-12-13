@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>Episodes</h1>
+<ul class="episodes">
+{{ range .Pages.ByWeight.Reverse }}<li><a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time></li>{{ else }}<li>The first episode is on its way.</li>{{ end }}
+</ul>
+{{ end }}

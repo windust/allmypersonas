@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ site.Title }}</h1>
+  <p class="tagline">{{ site.Params.tagline }}</p>
+  <p>{{ site.Params.description }}</p>
+</section>
+{{ $episodes := (where site.RegularPages "Section" "episodes").ByWeight.Reverse }}
+{{ with $episodes }}
+  {{ with index . 0 }}
+  <section class="latest">
+    <h2>Latest: <a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a></h2>
+    <p>{{ .Summary }}</p>
+  </section>
+  {{ end }}
+  <section>
+    <h2>All episodes</h2>
+    <ul class="episodes">
+    {{ range . }}<li><a href="{{ .RelPermalink }}">Episode {{ .Params.episode }}: {{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time></li>{{ end }}
+    </ul>
+  </section>
+{{ else }}
+  <p class="soon">The first episode is on its way. Subscribe to the <a href="/index.xml">RSS feed</a> to hear when it lands, or meet the <a href="/cast/">cast</a>.</p>
+{{ end }}
+{{ end }}

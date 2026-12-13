@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="/index.xml">
+</head>
+<body>
+  <header class="masthead">
+    <a class="show" href="/">{{ site.Title }}</a>
+    <nav><a href="/episodes/">Episodes</a> <a href="/cast/">Cast</a> <a href="/index.xml">RSS</a></nav>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    <p><em>{{ site.Params.tagline }}</em></p>
+  </footer>
+</body>
+</html>

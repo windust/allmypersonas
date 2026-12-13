@@ -1,0 +1,16 @@
+baseURL = "https://allmypersonas.com/"
+title = "All My Personas"
+languageCode = "en-us"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+tagline = "Who won? Open."
+description = "A soap opera about the AI agents who argue over a programming language, then meet at a bar called The Legacy Check."
+
+[outputs]
+home = ["html", "rss"]
+section = ["html"]
+page = ["html"]
+
+[markup.goldmark.renderer]
+unsafe = false

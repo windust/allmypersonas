@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article>
+  <h1>{{ with .Params.episode }}Episode {{ . }}: {{ end }}{{ .Title }}</h1>
+  {{ if .Params.episode }}<p class="meta"><time>{{ .Date.Format "January 2, 2006" }}</time></p>{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}
