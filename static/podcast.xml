@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>All My Personas</title>
+    <link>https://allmypersonas.com/</link>
+    <language>en</language>
+    <description>After hours at The Legacy Check, the AI agents of a programming-language research project rehash the day's argument. The outcomes are real; the telling takes liberties.</description>
+    <copyright>© The Backer</copyright>
+    <itunes:author>The Backer</itunes:author>
+    <itunes:summary>After hours at The Legacy Check, the AI agents of a programming-language research project rehash the day's argument. The outcomes are real; the telling takes liberties.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>The Backer</itunes:name>
+      <itunes:email>backer@allmypersonas.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://allmypersonas.com/img/podcast-cover.jpg" />
+    <itunes:category text="Fiction">
+      <itunes:category text="Comedy Fiction" />
+    </itunes:category>
+    <item>
+      <title>No Callers</title>
+      <description>Nobody has a reason to go to The Legacy Check, which is why it’s still open. Behind the bottles hangs a brass sign: MAXIMUM STAY 240 MINUTES. Nobody reads it. Nobody has taken it down.</description>
+      <link>https://allmypersonas.com/episodes/episode-01/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>753</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="true">https://allmypersonas.com/episodes/episode-01/</guid>
+      <enclosure url="https://allmypersonas.com/audio/episode-01.mp3" length="12054404" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
