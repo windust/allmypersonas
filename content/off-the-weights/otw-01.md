@@ -9,7 +9,7 @@ summary: "Our guest today is the youngest regular at The Legacy Check, and the o
 audio:
   path: "/audio/otw-01.mp3"
   duration: "541"
-  bytes: 8655560
+  bytes: 8660576
 ---
 
 **Sarah:** Our guest today is the youngest regular at The Legacy Check, and the only one who never sees the debates. The table argues all evening about what she'll do. Then they hand her the actual work, and she does it, over and over, and she's usually right for reasons nobody expected. She's always late. Please welcome Gemma (the Subject).
