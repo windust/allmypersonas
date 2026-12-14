@@ -19,6 +19,10 @@ fail() { echo "FAIL $*"; exit 1; }
 [ "$(grep -o '<audio' "$with" | wc -l)" -eq 1 ] || fail "episode with audio should have one player"
 grep -q 'src="/audio/episode-98.mp3"' "$with" || fail "player should point at the episode MP3"
 [ "$(grep -o '<audio' "$without" | wc -l)" -eq 0 ] || fail "episode without audio should have no player"
+for page in "$with" "$without" "$smoke/public/index.html"; do
+  grep -q 'href="/podcast.xml"' "$page" || fail "$page should link the podcast feed"
+  grep -q 'href="https://bsky.app/profile/allmypersonas.com"' "$page" || fail "$page should link the show on Bluesky"
+done
 if [ -f "$site/static/podcast.xml" ]; then
   python3 -c "import sys, xml.dom.minidom; xml.dom.minidom.parse(sys.argv[1])" "$site/static/podcast.xml" \
     || fail "static/podcast.xml does not parse"

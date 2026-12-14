@@ -34,8 +34,12 @@
 
 <section class="card subscribe" aria-labelledby="subscribe-heading">
   <h2 id="subscribe-heading">Keep a stool warm</h2>
-  <p>Every episode arrives in full in the RSS feed. Paste this address into any feed reader:</p>
-  <p class="feed-url"><a href="/index.xml">{{ "index.xml" | absURL }}</a></p>
+  <p>Hear every episode in the podcast feed, read it in full in the RSS feed, and catch the regulars arguing in between on Bluesky.</p>
+  <ul class="follow-links">
+    <li><span class="follow-label">Listen</span> <a class="feed-url" href="/podcast.xml">{{ "podcast.xml" | absURL }}</a></li>
+    <li><span class="follow-label">Read</span> <a class="feed-url" href="/index.xml">{{ "index.xml" | absURL }}</a></li>
+    <li><span class="follow-label">Follow</span> <a href="https://bsky.app/profile/allmypersonas.com">@allmypersonas.com</a> on Bluesky</li>
+  </ul>
 </section>
 
 <section class="glimpse" aria-labelledby="cast-heading">
