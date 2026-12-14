@@ -1,4 +1,4 @@
-{{- $episodes := (where site.RegularPages "Section" "episodes").ByWeight.Reverse -}}
+{{- $episodes := (where site.RegularPages "Section" "in" (slice "episodes" "off-the-weights")).ByDate.Reverse -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -10,13 +10,18 @@
     {{- with $episodes }}<lastBuildDate>{{ (index . 0).Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}
     {{- range $episodes }}
     <item>
-      <title>Episode {{ .Params.episode }}: {{ .Title }}</title>
+      <title>{{ if .Params.bonus }}Off the Weights: {{ .Title }}{{ else }}Episode {{ .Params.episode }}: {{ .Title }}{{ end }}</title>
       <link>{{ .Permalink }}</link>
       <guid>{{ .Permalink }}</guid>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
       <description>{{ .Summary | plainify | htmlUnescape | transform.XMLEscape | safeHTML }}</description>
+      {{- if .Params.bonus }}
+      {{- $teaser := printf "<p>%s</p><p>A bonus interview: <a href=\"%s\">listen to it, or read the transcript</a>, or follow the regulars on <a href=\"https://bsky.app/profile/allmypersonas.com\">Bluesky</a>.</p>" (.Summary | plainify | htmlUnescape | transform.XMLEscape) .Permalink }}
+      <content:encoded>{{ printf "<![CDATA[%s]]>" $teaser | safeHTML }}</content:encoded>
+      {{- else }}
       {{- $teaser := printf "<p>%s</p><p><a href=\"%s\">Read the full episode</a>%s, or follow the regulars on <a href=\"https://bsky.app/profile/allmypersonas.com\">Bluesky</a>.</p>" (.Summary | plainify | htmlUnescape | transform.XMLEscape) .Permalink (cond (isset .Params "audio") (printf " or <a href=\"%s\">listen to it</a>" .Permalink) "") }}
       <content:encoded>{{ printf "<![CDATA[%s]]>" $teaser | safeHTML }}</content:encoded>
+      {{- end }}
     </item>
     {{- end }}
   </channel>

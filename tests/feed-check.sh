@@ -12,6 +12,8 @@ tar -C "$site" --exclude=.git --exclude=public --exclude=.env --exclude='./.smok
 mkdir -p "$smoke/content/episodes"
 cp "$site/tests/feed-fixture.md" "$smoke/content/episodes/episode-99.md"
 cp "$site/tests/audio-fixture.md" "$smoke/content/episodes/episode-98.md"
+mkdir -p "$smoke/content/off-the-weights"
+cp "$site/tests/weights-fixture.md" "$smoke/content/off-the-weights/otw-97.md"
 "$hugo" --source "$smoke" --destination "$smoke/public" --quiet
 with="$smoke/public/episodes/episode-98/index.html"
 without="$smoke/public/episodes/episode-99/index.html"
@@ -19,7 +21,12 @@ fail() { echo "FAIL $*"; exit 1; }
 [ "$(grep -o '<audio' "$with" | wc -l)" -eq 1 ] || fail "episode with audio should have one player"
 grep -q 'src="/audio/episode-98.mp3"' "$with" || fail "player should point at the episode MP3"
 [ "$(grep -o '<audio' "$without" | wc -l)" -eq 0 ] || fail "episode without audio should have no player"
-for page in "$with" "$without" "$smoke/public/index.html"; do
+bonus="$smoke/public/off-the-weights/otw-97/index.html"
+[ "$(grep -o '<audio' "$bonus" | wc -l)" -eq 1 ] || fail "bonus interview should have one player"
+grep -q 'src="/audio/otw-97.mp3"' "$bonus" || fail "bonus player should point at its MP3"
+grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/off-the-weights/index.html" || fail "the section list should link the interview"
+grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/index.html" || fail "the home page should link the latest interview"
+for page in "$with" "$without" "$bonus" "$smoke/public/index.html"; do
   grep -q 'href="/podcast.xml"' "$page" || fail "$page should link the podcast feed"
   grep -q 'href="https://bsky.app/profile/allmypersonas.com"' "$page" || fail "$page should link the show on Bluesky"
 done
@@ -30,9 +37,15 @@ fi
 python3 - "$smoke/public/index.xml" <<'PY' || fail "index.xml should carry a summary and links, not the full episode"
 import sys, xml.dom.minidom
 doc = xml.dom.minidom.parse(sys.argv[1])
+titles = []
 for item in doc.getElementsByTagName("item"):
+    title = item.getElementsByTagName("title")[0].firstChild.data
+    titles.append(title)
     body = item.getElementsByTagName("content:encoded")[0].firstChild.data
-    assert "Read the full episode" in body, body[:200]
+    expected = "read the transcript" if title.startswith("Off the Weights:") else "Read the full episode"
+    assert expected in body, body[:200]
+    assert "Our guest is" not in body, "the feed carries a summary, not the transcript"
     assert len(body) < 1500, len(body)
+assert "Off the Weights: Weights Check" in titles, titles
 PY
 echo PASS

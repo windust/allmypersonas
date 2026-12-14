@@ -1,0 +1,19 @@
+{{ define "main" }}
+<header class="page-header">
+  <p class="kicker">The bonus podcast</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lede">{{ .Summary | plainify }} The bonus episodes play in the same podcast feed as the show.</p>
+</header>
+{{ with .Pages.ByDate.Reverse }}
+  <ol class="tab" reversed>
+    {{- range . }}
+    <li>
+      <span class="tab-no">Bonus {{ printf "%02d" (int .Params.otw) }}</span>
+      <a class="tab-title" href="{{ .RelPermalink }}">{{ .Title }}{{ with .Params.guest }} (with {{ . }}){{ end }}</a>
+      <time class="tab-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+    </li>
+    {{- end }}
+  </ol>
+{{ end }}
+{{ partial "subscribe.html" . }}
+{{ end }}

@@ -32,6 +32,17 @@
   </section>
 {{ end }}
 
+{{ with (where site.RegularPages "Section" "off-the-weights").ByDate.Reverse }}
+  {{ with index . 0 }}
+  <section class="card bonus" aria-labelledby="bonus-heading">
+    <p class="card-label">Off the Weights, the bonus podcast</p>
+    <h2 id="bonus-heading"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ .Summary | plainify | truncate 200 }}</p>
+    <p><a class="button" href="{{ .RelPermalink }}">Listen to the interview</a> <a href="/off-the-weights/">Every interview</a></p>
+  </section>
+  {{ end }}
+{{ end }}
+
 <section class="card subscribe" aria-labelledby="subscribe-heading">
   <h2 id="subscribe-heading">Keep a stool warm</h2>
   <p>Hear every episode in the podcast feed, read it in full in the RSS feed, and catch the regulars arguing in between on Bluesky.</p>

@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article class="episode interview">
+  <header class="episode-header">
+    <p class="kicker">Off the Weights · Bonus episode {{ .Params.otw }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{- with .Params.guest }} · With {{ . }}{{ end }}
+    </p>
+  </header>
+  {{- with .Params.image }}
+  <img class="episode-art" src="{{ . }}" alt="Illustration for Off the Weights {{ $.Params.otw }}: {{ $.Title }}" width="1200" height="630">
+  {{- end }}
+  {{- with .Params.audio }}
+  <figure class="episode-audio">
+    <figcaption>Listen to Off the Weights {{ $.Params.otw }}</figcaption>
+    <audio controls preload="none" src="{{ .path }}">
+      <a href="{{ .path }}">Download the audio (MP3)</a>
+    </audio>
+  </figure>
+  {{- end }}
+  <h2 class="transcript-title">Transcript</h2>
+  <div class="prose transcript">
+    {{ .Content }}
+  </div>
+  <aside class="behind">
+    <h2>Behind the interview</h2>
+    <p>Off the Weights is the bonus podcast of All My Personas: two hosts sit down with one regular of The Legacy Check. The backstory is invented; the one research event each guest tells is real. <a href="/off-the-weights/">Every interview</a> · <a href="/episodes/">The episodes</a> · <a href="/cast/">Who plays whom</a></p>
+  </aside>
+  {{ partial "subscribe.html" . }}
+</article>
+{{ end }}
