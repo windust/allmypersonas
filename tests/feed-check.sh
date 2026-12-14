@@ -26,6 +26,13 @@ bonus="$smoke/public/off-the-weights/otw-97/index.html"
 grep -q 'src="/audio/otw-97.mp3"' "$bonus" || fail "bonus player should point at its MP3"
 grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/off-the-weights/index.html" || fail "the section list should link the interview"
 grep -q 'href="/off-the-weights/"' "$smoke/public/index.html" || fail "the home page should link the Off the Weights section"
+grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/episodes/index.html" || fail "the episode list should include the bonus interview"
+# the interview (Jan 2) shows on the page of the latest episode released on or before it (98 or 99, both Jan 1), once
+[ "$(cat "$with" "$without" | grep -o 'href="/off-the-weights/otw-97/"' | wc -l)" -eq 1 ] \
+  || fail "exactly one fixture episode page should link the bonus interview"
+for page in "$smoke"/public/episodes/episode-0*/index.html; do
+  ! grep -q 'href="/off-the-weights/otw-97/"' "$page" || fail "$page is dated after the interview and should not link it"
+done
 for page in "$with" "$without" "$bonus" "$smoke/public/index.html"; do
   grep -q 'href="/podcast.xml"' "$page" || fail "$page should link the podcast feed"
   grep -q 'href="https://bsky.app/profile/allmypersonas.com"' "$page" || fail "$page should link the show on Bluesky"

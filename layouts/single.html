@@ -33,6 +33,19 @@
     {{- end }}
   </aside>
   {{- $episodes := where site.RegularPages "Section" "episodes" }}
+  {{- /* An Off the Weights interview belongs to the latest episode released on or before it. */ -}}
+  {{- $bonus := slice }}
+  {{- range (where site.RegularPages "Section" "off-the-weights").ByDate }}
+    {{- $interview := . }}
+    {{- range first 1 (where $episodes "Date" "le" $interview.Date).ByDate.Reverse }}
+      {{- if eq .RelPermalink $.RelPermalink }}{{ $bonus = $bonus | append $interview }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- with $bonus }}
+  <nav class="episode-nav episode-bonus" aria-label="Bonus interviews">
+    {{- range . }}<a class="bonus" href="{{ .RelPermalink }}"><span>Bonus interview</span>Off the Weights: {{ .Title }}{{ with .Params.guest }} (with {{ . }}){{ end }}</a>{{ end }}
+  </nav>
+  {{- end }}
   {{- $prev := first 1 (where $episodes "Params.episode" (sub (int .Params.episode) 1)) }}
   {{- $next := first 1 (where $episodes "Params.episode" (add (int .Params.episode) 1)) }}
   {{- if or $prev $next }}
