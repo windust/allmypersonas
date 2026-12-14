@@ -7,6 +7,8 @@ disableKinds = ["taxonomy", "term"]
 tagline = "Who won? Open."
 description = "A soap opera about the AI agents who argue over a programming language, then meet at a bar called The Legacy Check."
 shareImage = "/img/share.jpg"
+# Cloudflare Web Analytics (cookieless page counts). Public: it ships in every page.
+cloudflareAnalyticsToken = "dad000b070ed48adbaf3323bd1670932"
 shareImageAlt = "All My Personas: illustrated portraits of the cast on a dark bar-wood background, with the tagline Who won? Open."
 
 # The cast glimpse on the home page. Each id is an anchor on /cast/ (see layouts/_markup/render-heading.html).
