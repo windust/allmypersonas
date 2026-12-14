@@ -40,7 +40,8 @@ jobs:
           hugo --source "$smoke" --destination "$smoke/public" --quiet
           grep -q '<item>' "$smoke/public/index.xml"
           grep -q 'content:encoded><!\[CDATA\[' "$smoke/public/index.xml"
-          grep -q 'only the full text carries this line' "$smoke/public/index.xml"
+          ! grep -q 'only the full text carries this line' "$smoke/public/index.xml"
+          grep -q 'Read the full episode' "$smoke/public/index.xml"
           python3 -c "import sys, xml.dom.minidom; xml.dom.minidom.parse(sys.argv[1])" "$smoke/public/index.xml"
           ! grep -q '&amp;amp;' "$smoke/public/index.xml"
           grep -q 'atom:link href="https://allmypersonas.com/index.xml"' "$smoke/public/index.xml"

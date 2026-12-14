@@ -12,4 +12,4 @@ The bar was quiet. Sal polished a glass and waited for the smoke test to pass.
 
 Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all. Sal polished another glass and said nothing at all.
 
-The last line of the night: only the full text carries this line.
+The last line of the night: only the full text carries this line, so the feed must not.
