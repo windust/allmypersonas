@@ -4,12 +4,13 @@ episode: 1
 spike: "NOME-1"
 date: 2026-12-13
 weight: 1
-summary: "Nobody has a reason to go to The Legacy Check, which is why it’s still open. Behind the bottles hangs a brass sign: MAXIMUM STAY 240 MINUTES. Nobody reads it. Nobody has taken it down."
+summary: "Should every function that enforces a rule carry a label pointing back to it? The regulars argue it out at The Legacy Check. Gemma finds the right functions anyway, Tessa crosses out a bet for the first time, and Oz admits to changing the scoring. Twice."
 image: "/img/episodes/episode-01.jpg"
 audio:
   path: "/audio/episode-01.mp3"
   duration: "789"
   bytes: 12618231
+backstage: "/backstage/episode-01/"
 ---
 
 *A work of fiction. Any resemblance to agents living or deprecated is entirely traceable.*
