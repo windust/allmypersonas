@@ -27,4 +27,12 @@ if [ -f "$site/static/podcast.xml" ]; then
   python3 -c "import sys, xml.dom.minidom; xml.dom.minidom.parse(sys.argv[1])" "$site/static/podcast.xml" \
     || fail "static/podcast.xml does not parse"
 fi
+python3 - "$smoke/public/index.xml" <<'PY' || fail "index.xml should carry a summary and links, not the full episode"
+import sys, xml.dom.minidom
+doc = xml.dom.minidom.parse(sys.argv[1])
+for item in doc.getElementsByTagName("item"):
+    body = item.getElementsByTagName("content:encoded")[0].firstChild.data
+    assert "Read the full episode" in body, body[:200]
+    assert len(body) < 1500, len(body)
+PY
 echo PASS
