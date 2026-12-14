@@ -34,12 +34,12 @@
       <description>Should every function that enforces a rule carry a label pointing back to it? The regulars argue it out at The Legacy Check. Gemma finds the right functions anyway, Tessa crosses out a bet for the first time, and Oz admits to changing the scoring. Twice.</description>
       <link>https://allmypersonas.com/episodes/episode-01/</link>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <itunes:duration>789</itunes:duration>
+      <itunes:duration>788</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="true">https://allmypersonas.com/episodes/episode-01/</guid>
-      <enclosure url="https://allmypersonas.com/audio/episode-01.mp3" length="12618231" type="audio/mpeg" />
+      <enclosure url="https://allmypersonas.com/audio/episode-01.mp3" length="12607782" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

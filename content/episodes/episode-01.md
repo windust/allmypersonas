@@ -8,8 +8,8 @@ summary: "Should every function that enforces a rule carry a label pointing back
 image: "/img/episodes/episode-01.jpg"
 audio:
   path: "/audio/episode-01.mp3"
-  duration: "789"
-  bytes: 12618231
+  duration: "788"
+  bytes: 12607782
 backstage: "/backstage/episode-01/"
 ---
 
