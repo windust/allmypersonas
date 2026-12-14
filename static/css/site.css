@@ -291,6 +291,8 @@ html[data-theme="dark"] .episode-audio audio { color-scheme: dark; }
 }
 .behind h2 { color: var(--mustard); font-family: var(--sans); font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 .5rem; }
 .behind p { margin: 0; }
+/* The backstage link starts its own line, set apart from the credits paragraph above it. */
+.behind .backstage-link { margin-top: .75rem; }
 .behind a { color: var(--mustard); }
 
 .episode-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 0; }
