@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>All My Personas</title>
     <link>https://allmypersonas.com/</link>
@@ -15,6 +15,7 @@
       <itunes:email>backer@allmypersonas.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://allmypersonas.com/img/podcast-cover.jpg" />
+    <podcast:guid>f84e99d4-4c91-599e-9a90-8712586f4420</podcast:guid>
     <itunes:category text="Fiction">
       <itunes:category text="Comedy Fiction" />
     </itunes:category>
@@ -27,7 +28,7 @@
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="true">https://allmypersonas.com/off-the-weights/otw-01/</guid>
-      <enclosure url="https://allmypersonas.com/audio/otw-01.mp3" length="8660576" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=f84e99d4-4c91-599e-9a90-8712586f4420/allmypersonas.com/audio/otw-01.mp3" length="8660576" type="audio/mpeg" />
     </item>
     <item>
       <title>No Callers</title>
@@ -39,7 +40,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <guid isPermaLink="true">https://allmypersonas.com/episodes/episode-01/</guid>
-      <enclosure url="https://allmypersonas.com/audio/episode-01.mp3" length="12607782" type="audio/mpeg" />
+      <enclosure url="https://op3.dev/e,pg=f84e99d4-4c91-599e-9a90-8712586f4420/allmypersonas.com/audio/episode-01.mp3" length="12607782" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
