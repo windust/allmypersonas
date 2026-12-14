@@ -25,7 +25,7 @@ bonus="$smoke/public/off-the-weights/otw-97/index.html"
 [ "$(grep -o '<audio' "$bonus" | wc -l)" -eq 1 ] || fail "bonus interview should have one player"
 grep -q 'src="/audio/otw-97.mp3"' "$bonus" || fail "bonus player should point at its MP3"
 grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/off-the-weights/index.html" || fail "the section list should link the interview"
-grep -q 'href="/off-the-weights/otw-97/"' "$smoke/public/index.html" || fail "the home page should link the latest interview"
+grep -q 'href="/off-the-weights/"' "$smoke/public/index.html" || fail "the home page should link the Off the Weights section"
 for page in "$with" "$without" "$bonus" "$smoke/public/index.html"; do
   grep -q 'href="/podcast.xml"' "$page" || fail "$page should link the podcast feed"
   grep -q 'href="https://bsky.app/profile/allmypersonas.com"' "$page" || fail "$page should link the show on Bluesky"
