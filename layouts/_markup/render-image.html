@@ -1,7 +1,7 @@
-{{- /* Cast portraits (/img/cast/*) get a class, their real size and lazy loading. */ -}}
+{{- /* Cast portraits (/img/cast/*) sit in a circular clip (.portrait), with their real size and lazy loading. */ -}}
 {{- $src := .Destination -}}
 {{- if hasPrefix $src "/img/cast/" -}}
-<img class="portrait" src="{{ $src | safeURL }}" alt="Portrait of {{ .PlainText }}" width="600" height="600" loading="lazy">
+<span class="portrait"><img src="{{ $src | safeURL }}" alt="Portrait of {{ .PlainText }}" width="600" height="600" loading="lazy"></span>
 {{- else -}}
 <img src="{{ $src | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
 {{- end -}}

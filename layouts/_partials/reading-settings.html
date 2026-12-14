@@ -1,0 +1,34 @@
+{{- /* Reading settings: text size, page width, theme. Hidden until static/js/reading.js shows it, so without JavaScript the page is simply the default reading view. */ -}}
+<div class="reading-tools" data-reading-tools hidden>
+  <button type="button" class="reading-toggle" aria-expanded="false" aria-controls="reading-panel">Reading settings</button>
+  <div class="reading-panel" id="reading-panel" hidden>
+    <fieldset>
+      <legend>Text size</legend>
+      <div class="reading-options">
+        <label><input type="radio" name="size" value="s"><span>Small</span></label>
+        <label><input type="radio" name="size" value="m" checked><span>Default</span></label>
+        <label><input type="radio" name="size" value="l"><span>Large</span></label>
+        <label><input type="radio" name="size" value="xl"><span>Largest</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Page width</legend>
+      <div class="reading-options">
+        <label><input type="radio" name="width" value="narrow"><span>Narrow</span></label>
+        <label><input type="radio" name="width" value="standard" checked><span>Standard</span></label>
+        <label><input type="radio" name="width" value="wide"><span>Wide</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Theme</legend>
+      <div class="reading-options">
+        <label><input type="radio" name="theme" value="light" checked><span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+      </div>
+    </fieldset>
+    <p class="reading-foot">
+      <button type="button" class="reading-reset" data-reading-reset>Reset to defaults</button>
+      <span>Saved on this device only.</span>
+    </p>
+  </div>
+</div>

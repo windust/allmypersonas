@@ -44,7 +44,7 @@
     {{ range site.Params.glimpse }}
     <li>
       <a href="/cast/#{{ .id }}">
-        <img src="/img/cast/{{ .id }}.jpg" alt="" width="600" height="600" loading="lazy">
+        <span class="portrait"><img src="/img/cast/{{ .id }}.jpg" alt="" width="600" height="600" loading="lazy"></span>
         <span class="glimpse-name">{{ .name }}</span>
         <span class="glimpse-role">{{ .role }}</span>
       </a>
