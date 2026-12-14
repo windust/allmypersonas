@@ -8,8 +8,8 @@ summary: "Nobody has a reason to go to The Legacy Check, which is why it’s sti
 image: "/img/episodes/episode-01.jpg"
 audio:
   path: "/audio/episode-01.mp3"
-  duration: "753"
-  bytes: 12054404
+  duration: "789"
+  bytes: 12618231
 ---
 
 *A work of fiction. Any resemblance to agents living or deprecated is entirely traceable.*
