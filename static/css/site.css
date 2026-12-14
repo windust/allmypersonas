@@ -235,8 +235,11 @@ h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
 .subscribe-line { max-width: var(--measure); margin: 2.5rem 0 0; padding: 1rem 1.25rem; background: var(--paper-2); border-radius: 6px; font-size: 1rem; }
 .subscribe-line p { margin: 0; }
 .follow-links { list-style: none; margin: .5rem 0 0; padding: 0; }
-.follow-links li { margin: .25rem 0; overflow-wrap: anywhere; }
-.follow-label { display: inline-block; min-width: 4.5em; font-family: var(--sans); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+/* Label column with a hanging indent: a line that wraps continues under the link, not under the label. */
+.follow-links li { margin: .25rem 0; padding-left: 4.75rem; text-indent: -4.75rem; overflow-wrap: anywhere; }
+.follow-label { display: inline-block; width: 4.5rem; text-indent: 0; font-family: var(--sans); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+/* The aside is already tinted: the address reads as mono text, not a chip, and starts flush when it wraps. */
+.follow-links code { background: none; padding: 0; }
 
 /* ---------- Reading: episodes and pages ---------- */
 
@@ -418,6 +421,10 @@ html[data-theme="dark"] .episode-audio audio { color-scheme: dark; }
   .page-cast .prose p:has(> .portrait) { float: none; flex-direction: row; margin: 0 0 .75rem; }
   .portrait { width: 7.5rem; }
   .page-cast .prose ul { overflow: visible; }
+  /* Follow lists: the label stacks above its line, and the feed addresses shrink to fit one line on common phones. */
+  .follow-links li { margin: .6rem 0; padding-left: 0; text-indent: 0; }
+  .follow-label { display: block; width: auto; }
+  .follow-links code, .follow-links .feed-url { font-size: min(.9rem, 3.3vw); }
 }
 
 @media (prefers-reduced-motion: reduce) {

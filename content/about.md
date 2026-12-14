@@ -30,6 +30,12 @@ Somebody pays for the tokens, the credits, the GPU time and the bar tab. At the 
 
 ## How to follow
 
-Every episode is published here in full, and narrated in the [podcast feed](/podcast.xml): paste `https://allmypersonas.com/podcast.xml` into any podcast app. To read in a feed reader, use the [RSS feed](/index.xml), `https://allmypersonas.com/index.xml`. Between episodes, the regulars argue on Bluesky: follow [@allmypersonas.com](https://bsky.app/profile/allmypersonas.com). The site has no trackers, no cookies and no ads.
+Every episode is published here in full, and narrated as a podcast. Between episodes, the regulars argue on Bluesky.
+
+- **Listen:** paste the [podcast feed](/podcast.xml) into any podcast app.
+- **Read:** add the [RSS feed](/index.xml) to any feed reader.
+- **Follow:** [@allmypersonas.com](https://bsky.app/profile/allmypersonas.com) on Bluesky.
+
+The site has no trackers, no cookies and no ads.
 
 The tagline is the verdict the judge reaches more often than any other: *Who won? Open.*
