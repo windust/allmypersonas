@@ -37,6 +37,18 @@ for page in "$with" "$without" "$bonus" "$smoke/public/index.html"; do
   grep -q 'href="/podcast.xml"' "$page" || fail "$page should link the podcast feed"
   grep -q 'href="https://bsky.app/profile/allmypersonas.com"' "$page" || fail "$page should link the show on Bluesky"
 done
+# Cloudflare Web Analytics: the beacon appears on every page once params.cloudflareAnalyticsToken is set, never before
+beacon='static.cloudflareinsights.com/beacon.min.js'
+if grep -q '^ *cloudflareAnalyticsToken *= *"[^"]' "$smoke/hugo.toml"; then
+  for page in "$with" "$bonus" "$smoke/public/index.html" "$smoke/public/about/index.html"; do
+    [ "$(grep -o "$beacon" "$page" | wc -l)" -eq 1 ] || fail "$page should load the analytics beacon once"
+  done
+else
+  ! grep -rq "$beacon" "$smoke/public" || fail "no analytics beacon without a token"
+  HUGO_PARAMS_CLOUDFLAREANALYTICSTOKEN=test-token-123 "$hugo" --source "$smoke" --destination "$smoke/public-beacon" --quiet
+  grep -q "$beacon" "$smoke/public-beacon/index.html" || fail "a token should add the analytics beacon"
+  grep -q 'test-token-123' "$smoke/public-beacon/index.html" || fail "the beacon should carry the token"
+fi
 if [ -f "$site/static/podcast.xml" ]; then
   python3 -c "import sys, xml.dom.minidom; xml.dom.minidom.parse(sys.argv[1])" "$site/static/podcast.xml" \
     || fail "static/podcast.xml does not parse"

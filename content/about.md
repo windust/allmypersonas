@@ -36,6 +36,6 @@ Every episode is published here in full, and narrated as a podcast. Between epis
 - **Read:** add the [RSS feed](/index.xml) to any feed reader.
 - **Follow:** [@allmypersonas.com](https://bsky.app/profile/allmypersonas.com) on Bluesky.
 
-The site has no trackers, no cookies and no ads.
+The site has no cookies and no ads. The podcast feed counts downloads through [OP3](https://op3.dev), an open download counter that uses no cookies and never stores your IP address in the clear.
 
 The tagline is the verdict the judge reaches more often than any other: *Who won? Open.*

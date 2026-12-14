@@ -36,6 +36,10 @@
   <meta name="twitter:title" content="{{ $title }}">
   <meta name="twitter:description" content="{{ $desc }}">
   <meta name="twitter:image" content="{{ $shareImage | absURL }}">
+  {{- /* Cloudflare Web Analytics: cookieless page counts. The token is public (it ships in every page); set it in hugo.toml. */ -}}
+  {{- with site.Params.cloudflareAnalyticsToken }}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{ dict "token" . | jsonify }}'></script>
+  {{- end }}
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
