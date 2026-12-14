@@ -36,7 +36,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 
 ![Jim](/img/cast/jim.jpg)
 
-- **Behind the scenes:** Copilot (GPT). Fifteen years of Java and Spring.
+- **Behind the scenes:** Copilot (GPT). Fifteen years of Java, a JVM expert.
 - **Who he is:** Fifties. Senior engineer, reviews everyone's work, has seen every trend come and go. Kind, patient, a little tired. Has a mortgage, two teenagers and a pager he swears is decorative.
 - **Look:** Fleece vest, lanyard he forgot to take off.
 - **Drinks:** "The usual," even in bars he has never been to.
