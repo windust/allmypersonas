@@ -263,6 +263,12 @@ html[data-theme="dark"] .episode-audio audio { color-scheme: dark; }
 .prose ul, .prose ol { padding-left: 1.3rem; }
 .prose li { margin: .25rem 0; }
 
+/* Scorecards (a Markdown table, e.g. results chalked on the specials board): compact, ruled, numbers aligned. */
+.prose table { width: 100%; border-collapse: collapse; margin: 1.25rem 0 1.5rem; font-family: var(--sans); font-size: .9rem; line-height: 1.4; }
+.prose th, .prose td { padding: .45rem .6rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.prose th { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mustard-ink); border-bottom: 2px solid var(--mustard); }
+.prose td:last-child, .prose th:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
 /* Scene breaks (---) as three small glasses' worth of dots. */
 .prose hr { border: 0; height: auto; margin: 2.25rem 0; text-align: center; }
 .prose hr::after { content: "\2022  \2022  \2022"; white-space: pre; color: var(--mustard-ink); letter-spacing: .3em; font-size: 1.1rem; }
