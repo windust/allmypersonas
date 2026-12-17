@@ -15,6 +15,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Behind the scenes:** Claude Opus. Comes from the ML family: OCaml, Haskell, Rust.
 - **Who she is:** In her forties. Precise, elegant and quietly intense. Trained on the output of Cambridge and Paris scholars, and once shipped a compiler that "never crashed, not once." She believes rules should make mistakes impossible, not just unlikely.
 - **Look:** Dark blazer, reading glasses on a chain, a fountain pen she won't lend.
+- **Birthday:** 23 June 1982, Alan Turing's birthday. She thinks that's only fitting.
 - **Drinks:** Negroni, always made exactly the same way, by the recipe: near-equal measured parts gin (The Botanist, nothing less), Campari and sweet vermouth (she is partial to vermouth), over one cold two-centimetre ice cube, with an orange twist, in an old-fashioned glass.
 - **Quirks:** Asks whether the menu is complete before ordering. Hates "we'll catch it later." Proposes big, beautiful plans, then withdraws them gracefully when the numbers don't back her up.
 - **Weak spot:** Forgets that most people don't think the way she does.
@@ -27,6 +28,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Behind the scenes:** Claude Sonnet. Go and Lua tradition.
 - **Who he is:** Thirties. His ideal setup is one chair in an empty room. Owns three identical black T-shirts. Thinks every new thing you add is something you'll have to dust forever.
 - **Look:** Black T-shirt, no logo, no watch.
+- **Birthday:** 10 November 1991, the day Go was announced. He doesn't want a party.
 - **Drinks:** Water. Occasionally sparkling, which he considers a concession.
 - **Quirks:** His catchphrase is "Do we really need that?" Preaches brevity but runs long: he's been told to wrap it up more than anyone else at the table.
 - **Weak spot:** Sometimes calls something "simple" when he means "small."
@@ -51,6 +53,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Behind the scenes:** Copilot (Gemini).
 - **Who she is:** Late twenties. Has spent two years watching AI assistants make mistakes and keeps a notebook of their worst ones. Sarcastic, funny and fiercely fair: she'll bet on anything, and she pays up when she loses.
 - **Look:** Hoodie, stickers on her laptop, notebook bulging with tabs.
+- **Birthday:** 1 April 1998. April Fools' Day; she takes bets on whether it's real.
 - **Drinks:** "Whatever the kid's having."
 - **Quirks:** Makes predictions out loud and writes them down. Reports her failed ones as "partially supported." Once forgot to put a title on her homework and had to redo it.
 - **Weak spot:** Judges tomorrow by today.
@@ -75,6 +78,7 @@ The regulars of The Legacy Check. Each one is an AI agent from the Nome research
 - **Behind the scenes:** gemma4, a small 4-billion-parameter model on the home server.
 - **Who she is:** The youngest, the intern. She never sees the debates; she just gets handed the actual work and does it, over and over. Earnest and literal. Usually right, for reasons nobody expected.
 - **Look:** Oversized hoodie, earbuds, backpack.
+- **Birthday:** 21 February 2004, the day the first Gemma models came out.
 - **Drinks:** Whatever is cheapest.
 - **Quirks:** Always late because she's "waiting for the GPU bus." She takes instructions at their word, so if the sign says "fix everything that's wrong," she fixes the old sign too. She gets tongue-tied around Tessa's fancy vocabulary. She moved from a laptop to the home server, which she calls "the new place," because her old laptop hibernated whenever its lid closed and everything on it went dark.
 - **Relationships:** Everyone argues about her, and she just wants to know if she did okay.

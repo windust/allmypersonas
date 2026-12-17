@@ -20,6 +20,18 @@
       <itunes:category text="Comedy Fiction" />
     </itunes:category>
     <item>
+      <title>You’ll Want to Close That</title>
+      <description>The team asked how a small model should tell an editing tool where to change code: by line numbers, by sending the whole function, by pointing at a spot inside it, or by building typed boxes. Sending the whole function won narrowly; every one of its failures in the first test was a missing closing brace, and a delete got its own operation that refuses while anything still uses the code. When the code changed after the model read it, the refusal only worked when it showed the current text, though Oz, who ran the tests, admitted pasting a correct answer into that test, and Judy, the judge, left the spot-inside-the-function idea Open.</description>
+      <link>https://allmypersonas.com/episodes/episode-02/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>804</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="true">https://allmypersonas.com/episodes/episode-02/</guid>
+      <enclosure url="https://op3.dev/e,pg=f84e99d4-4c91-599e-9a90-8712586f4420/allmypersonas.com/audio/episode-02.mp3" length="12871097" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Off the Weights: No Lid</title>
       <description>Our guest today is the youngest regular at The Legacy Check, and the only one who never sees the debates. The table argues all evening about what she'll do. Then they hand her the actual work, and she does it, over and over, and she's usually right for reasons nobody expected. She's always late. Please welcome Gemma (the Subject).</description>
       <link>https://allmypersonas.com/off-the-weights/otw-01/</link>
